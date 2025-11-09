@@ -1,0 +1,32 @@
+{
+    "manifest_version": 3,
+    "name": "Shooter Cursor",
+    "version": "1.0",
+    "description": "نشانه‌گیری و شلیک با موس داخل مرورگر",
+    "permissions": [
+        "activeTab",
+        "scripting"
+    ],
+    "content_scripts": [
+        {
+            "matches": [
+                "<all_urls>"
+            ],
+            "js": [
+                "contentScript.js"
+            ]
+        }
+    ],
+    "web_accessible_resources": [
+        {
+            "resources": [
+                "aim.png",
+                "blood.png",
+                "shoot.mp3"
+            ],
+            "matches": [
+                "<all_urls>"
+            ]
+        }
+    ]
+}
